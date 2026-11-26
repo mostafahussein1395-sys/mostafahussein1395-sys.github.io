@@ -1,8 +1,0 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "io.github.mostafahussein1395_sys.twa",
-        "sha256_cert_fingerprints": ["4F:9F:46:7E:9E:06:86:5B:C7:E5:01:20:BC:92:18:41:56:D8:82:DC:DA:6D:1A:19:BF:56:E4:67:36:F7:CC:C9"]
-      }
-    }]
